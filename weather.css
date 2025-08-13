@@ -1,0 +1,27 @@
+body {
+    background-image: url('https://parade.com/.image/t_share/MTkwNTc2MDAyMTcyMzMxMTMz/winter-instagram-captions-1-jpg.jpg');
+    background-size: contain;
+    background-repeat:repeat;
+   
+   
+}
+.one{
+    text-align: center;
+    margin-top: 300px;
+    margin-bottom: 500px;
+    margin-left: 550px;
+    margin-right: 550px;
+    border-color: 2px solid blue;
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.button{
+    border-radius: 10px;
+    background-color:blue;
+    color: azure;
+    padding: 5px;
+    
+}
